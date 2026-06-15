@@ -1,0 +1,19 @@
+{
+  "name": "grokking-algorithms",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "yarn@1.22.22",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "start": "yarn dev",
+    "build": "tsc --noEmit",
+    "check": "biome check .",
+    "format": "biome format --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.8.3"
+  }
+}

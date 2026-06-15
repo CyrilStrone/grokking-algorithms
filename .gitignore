@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+
+.env
+.env.*
+
+yarn-error.log
+npm-debug.log*
